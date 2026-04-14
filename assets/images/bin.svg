@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Top-down waste bin / trash can -->
+  <!-- Outer can body -->
+  <circle cx="32" cy="36" r="22" fill="#1a1a2e" stroke="#0e0e1e" stroke-width="1.5"/>
+  <!-- Inner ring (perspective of cylindrical wall) -->
+  <circle cx="32" cy="36" r="18" fill="#141424" stroke="#222238" stroke-width="1"/>
+  <!-- Lid top-down -->
+  <ellipse cx="32" cy="28" rx="18" ry="10" fill="#1e1e36" stroke="#2a2a4a" stroke-width="1.2"/>
+  <!-- Lid handle -->
+  <rect x="28" y="24" width="8" height="4" fill="#2a2a48" stroke="#3a3a5a" stroke-width="0.8" rx="1"/>
+  <!-- Recycle symbol (simplified top-down) -->
+  <circle cx="32" cy="40" r="6" fill="none" stroke="#2a4a2a" stroke-width="1.5"/>
+  <line x1="32" y1="34" x2="32" y2="46" stroke="#2a4a2a" stroke-width="1" opacity="0.7"/>
+  <line x1="26" y1="40" x2="38" y2="40" stroke="#2a4a2a" stroke-width="1" opacity="0.7"/>
+  <!-- Shine -->
+  <ellipse cx="24" cy="30" rx="5" ry="3" fill="#262640" opacity="0.5" transform="rotate(-20 24 30)"/>
+</svg>

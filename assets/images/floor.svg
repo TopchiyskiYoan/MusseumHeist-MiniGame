@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" fill="#161626"/>
+  <!-- Parquet herringbone tiles -->
+  <!-- Row A: horizontal planks -->
+  <rect x="0"  y="0"  width="32" height="8" fill="#191930" stroke="#101020" stroke-width="0.5"/>
+  <rect x="32" y="0"  width="32" height="8" fill="#171728" stroke="#101020" stroke-width="0.5"/>
+  <!-- Row B: vertical planks (offset) -->
+  <rect x="0"  y="8"  width="8" height="16" fill="#171728" stroke="#101020" stroke-width="0.5"/>
+  <rect x="8"  y="8"  width="8" height="16" fill="#191930" stroke="#101020" stroke-width="0.5"/>
+  <rect x="16" y="8"  width="8" height="16" fill="#171728" stroke="#101020" stroke-width="0.5"/>
+  <rect x="24" y="8"  width="8" height="16" fill="#191930" stroke="#101020" stroke-width="0.5"/>
+  <rect x="32" y="8"  width="8" height="16" fill="#171728" stroke="#101020" stroke-width="0.5"/>
+  <rect x="40" y="8"  width="8" height="16" fill="#191930" stroke="#101020" stroke-width="0.5"/>
+  <rect x="48" y="8"  width="8" height="16" fill="#171728" stroke="#101020" stroke-width="0.5"/>
+  <rect x="56" y="8"  width="8" height="16" fill="#191930" stroke="#101020" stroke-width="0.5"/>
+  <!-- Row C: horizontal again -->
+  <rect x="0"  y="24" width="32" height="8" fill="#191930" stroke="#101020" stroke-width="0.5"/>
+  <rect x="32" y="24" width="32" height="8" fill="#171728" stroke="#101020" stroke-width="0.5"/>
+  <!-- Row D: vertical -->
+  <rect x="0"  y="32" width="8" height="16" fill="#191930" stroke="#101020" stroke-width="0.5"/>
+  <rect x="8"  y="32" width="8" height="16" fill="#171728" stroke="#101020" stroke-width="0.5"/>
+  <rect x="16" y="32" width="8" height="16" fill="#191930" stroke="#101020" stroke-width="0.5"/>
+  <rect x="24" y="32" width="8" height="16" fill="#171728" stroke="#101020" stroke-width="0.5"/>
+  <rect x="32" y="32" width="8" height="16" fill="#191930" stroke="#101020" stroke-width="0.5"/>
+  <rect x="40" y="32" width="8" height="16" fill="#171728" stroke="#101020" stroke-width="0.5"/>
+  <rect x="48" y="32" width="8" height="16" fill="#191930" stroke="#101020" stroke-width="0.5"/>
+  <rect x="56" y="32" width="8" height="16" fill="#171728" stroke="#101020" stroke-width="0.5"/>
+  <!-- Row E: horizontal -->
+  <rect x="0"  y="48" width="32" height="16" fill="#171728" stroke="#101020" stroke-width="0.5"/>
+  <rect x="32" y="48" width="32" height="16" fill="#191930" stroke="#101020" stroke-width="0.5"/>
+</svg>

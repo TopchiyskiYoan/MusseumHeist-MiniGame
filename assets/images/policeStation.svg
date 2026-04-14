@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" fill="#0d1220"/>
+  <!-- Building facade -->
+  <rect x="4" y="4" width="56" height="56" fill="#111826" stroke="#090e1a" stroke-width="1"/>
+  <!-- Roof ridge -->
+  <rect x="4" y="4" width="56" height="8" fill="#0a1030" stroke="#070c22" stroke-width="0.5"/>
+  <!-- Window row -->
+  <rect x="8"  y="16" width="10" height="10" fill="#0a1840" stroke="#1a3060" stroke-width="1" rx="1"/>
+  <rect x="27" y="16" width="10" height="10" fill="#0a1840" stroke="#1a3060" stroke-width="1" rx="1"/>
+  <rect x="46" y="16" width="10" height="10" fill="#0a1840" stroke="#1a3060" stroke-width="1" rx="1"/>
+  <!-- Window glow -->
+  <rect x="9"  y="17" width="4" height="4" fill="#1a2a5a" opacity="0.8"/>
+  <rect x="28" y="17" width="4" height="4" fill="#1a2a5a" opacity="0.8"/>
+  <rect x="47" y="17" width="4" height="4" fill="#1a2a5a" opacity="0.8"/>
+  <!-- Door -->
+  <rect x="24" y="40" width="16" height="20" fill="#0a0e1e" stroke="#1a3060" stroke-width="1" rx="1"/>
+  <rect x="30" y="44" width="4"  height="4"  fill="#1a2a5a" opacity="0.6"/>
+  <!-- Police badge star (center top) -->
+  <circle cx="32" cy="11" r="3" fill="none" stroke="#c0392b" stroke-width="1"/>
+  <line x1="32" y1="8"  x2="32" y2="14" stroke="#c0392b" stroke-width="0.8"/>
+  <line x1="29" y1="11" x2="35" y2="11" stroke="#c0392b" stroke-width="0.8"/>
+</svg>

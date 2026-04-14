@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Top-down civilian player — facing RIGHT -->
+  <!-- Shadow -->
+  <ellipse cx="33" cy="34" rx="18" ry="16" fill="#000010" opacity="0.35"/>
+  <!-- Body (jacket) -->
+  <circle cx="32" cy="32" r="17" fill="#1a5a8a" stroke="#0e3a5a" stroke-width="1.5"/>
+  <!-- Collar / shirt detail -->
+  <ellipse cx="32" cy="32" rx="8" ry="9" fill="#2470aa" stroke="#1a5080" stroke-width="0.8"/>
+  <!-- Tie -->
+  <polygon points="32,24 30,32 32,38 34,32" fill="#c0392b" stroke="#8a2018" stroke-width="0.5"/>
+  <!-- Head (facing right → ) -->
+  <circle cx="43" cy="28" r="9" fill="#2a8abf" stroke="#1a6a9a" stroke-width="1.2"/>
+  <!-- Face detail — eye direction dot -->
+  <circle cx="46" cy="26" r="2" fill="#e8d0a0" stroke="#c0a060" stroke-width="0.5"/>
+  <!-- Hair -->
+  <path d="M40,20 Q43,18 47,20 Q50,22 48,24" fill="#1a0a00" stroke="none" opacity="0.7"/>
+</svg>

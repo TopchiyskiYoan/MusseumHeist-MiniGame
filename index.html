@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Museum Heist: Midnight Diamond</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="game-container">
+    <canvas id="canvas"></canvas>
+
+    <!-- HUD (DOM layer above canvas) -->
+    <div id="hud" class="hidden">
+      <div id="hearts-container">
+        <span class="heart" data-i="0">&#9829;</span>
+        <span class="heart" data-i="1">&#9829;</span>
+        <span class="heart" data-i="2">&#9829;</span>
+        <span class="heart" data-i="3">&#9829;</span>
+        <span class="heart" data-i="4">&#9829;</span>
+      </div>
+      <div id="mask-status" class="civilian">CIVILIAN</div>
+      <div id="alarm-timer" class="hidden">5.0s</div>
+      <div id="key-hud"><img src="assets/images/key.png" alt="key" style="height:18px;vertical-align:middle;margin-right:3px"><span id="key-count">0</span>/3</div>
+      <div id="diamond-hud">&#9670; <span id="diamond-count">0</span>/1</div>
+      <div style="flex:1"></div>
+      <div id="chase-status" class="hidden">
+        <span id="chase-label">CHASED!</span>
+        <div id="chase-bar-track"><div id="chase-bar-fill"></div></div>
+      </div>
+      <button id="mute-btn" title="Toggle sound">&#128266;</button>
+    </div>
+
+    <!-- Full-screen UI overlay for menus / screens -->
+    <div id="ui-overlay"></div>
+  </div>
+
+  <!-- ── Load order: core → map → entities → systems → game ── -->
+
+  <!-- core/ — tile constants, FSM, base entity -->
+  <script src="js/core/tiles.js"></script>
+  <script src="js/core/fsm.js"></script>
+  <script src="js/core/entity.js"></script>
+
+  <!-- map/ — exterior map, interior map, pathfinding -->
+  <script src="js/map/map-ext.js"></script>
+  <script src="js/map/map-int.js"></script>
+  <script src="js/map/pathfinding.js"></script>
+
+  <!-- entities/ — player and all NPC classes -->
+  <script src="js/entities/player.js"></script>
+  <script src="js/entities/alert-npc.js"></script>
+  <script src="js/entities/citizen.js"></script>
+  <script src="js/entities/grass-npc.js"></script>
+  <script src="js/entities/guard.js"></script>
+  <script src="js/entities/police.js"></script>
+
+  <!-- systems/ — audio, renderer, UI -->
+  <script src="js/systems/audio.js"></script>
+  <script src="js/systems/audio-sounds.js"></script>
+  <script src="js/systems/renderer.js"></script>
+  <script src="js/systems/renderer-bg.js"></script>
+  <script src="js/systems/renderer-entities.js"></script>
+  <script src="js/systems/renderer-effects.js"></script>
+  <script src="js/systems/ui.js"></script>
+  <script src="js/systems/ui-screens.js"></script>
+
+  <!-- game/ — state, setup, scenes, events, update loops, render, bootstrap -->
+  <script src="js/game/game-state.js"></script>
+  <script src="js/game/game-setup.js"></script>
+  <script src="js/game/game-scenes.js"></script>
+  <script src="js/game/game-events.js"></script>
+  <script src="js/game/update-exterior.js"></script>
+  <script src="js/game/update-interior.js"></script>
+  <script src="js/game/game-render.js"></script>
+  <script src="js/game/main.js"></script>
+</body>
+</html>
