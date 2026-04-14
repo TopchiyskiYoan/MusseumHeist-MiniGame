@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Top-down park bench -->
+  <!-- Back rail -->
+  <rect x="6" y="6" width="52" height="8" fill="#5a3820" stroke="#3a2010" stroke-width="1" rx="1"/>
+  <!-- Seat slats (4 slats) -->
+  <rect x="6" y="18" width="52" height="7" fill="#6b4428" stroke="#3a2010" stroke-width="0.8" rx="1"/>
+  <rect x="6" y="27" width="52" height="7" fill="#5e3b22" stroke="#3a2010" stroke-width="0.8" rx="1"/>
+  <rect x="6" y="36" width="52" height="7" fill="#6b4428" stroke="#3a2010" stroke-width="0.8" rx="1"/>
+  <!-- Legs / supports (dark metal) -->
+  <rect x="6"  y="44" width="8"  height="14" fill="#222232" stroke="#141420" stroke-width="1" rx="1"/>
+  <rect x="50" y="44" width="8"  height="14" fill="#222232" stroke="#141420" stroke-width="1" rx="1"/>
+  <rect x="22" y="44" width="6"  height="10" fill="#1e1e2e" stroke="#141420" stroke-width="0.8" rx="1"/>
+  <rect x="36" y="44" width="6"  height="10" fill="#1e1e2e" stroke="#141420" stroke-width="0.8" rx="1"/>
+  <!-- Wood grain lines on slats -->
+  <line x1="14" y1="19" x2="14" y2="25" stroke="#7a5030" stroke-width="0.4" opacity="0.5"/>
+  <line x1="28" y1="19" x2="28" y2="25" stroke="#7a5030" stroke-width="0.4" opacity="0.5"/>
+  <line x1="42" y1="19" x2="42" y2="25" stroke="#7a5030" stroke-width="0.4" opacity="0.5"/>
+</svg>

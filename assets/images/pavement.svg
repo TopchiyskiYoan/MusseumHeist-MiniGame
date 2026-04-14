@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" fill="#1e1e2e"/>
+  <!-- Flagstone pattern -->
+  <rect x="1"  y="1"  width="30" height="14" fill="#222236" rx="0.5"/>
+  <rect x="33" y="1"  width="30" height="14" fill="#202034" rx="0.5"/>
+  <rect x="1"  y="17" width="14" height="14" fill="#202034" rx="0.5"/>
+  <rect x="17" y="17" width="30" height="14" fill="#222236" rx="0.5"/>
+  <rect x="49" y="17" width="14" height="14" fill="#202034" rx="0.5"/>
+  <rect x="1"  y="33" width="30" height="14" fill="#222236" rx="0.5"/>
+  <rect x="33" y="33" width="30" height="14" fill="#202034" rx="0.5"/>
+  <rect x="1"  y="49" width="14" height="14" fill="#202034" rx="0.5"/>
+  <rect x="17" y="49" width="30" height="14" fill="#222236" rx="0.5"/>
+  <rect x="49" y="49" width="14" height="14" fill="#222236" rx="0.5"/>
+  <!-- Grout shadow lines -->
+  <line x1="0" y1="16" x2="64" y2="16" stroke="#161624" stroke-width="1"/>
+  <line x1="0" y1="32" x2="64" y2="32" stroke="#161624" stroke-width="1"/>
+  <line x1="0" y1="48" x2="64" y2="48" stroke="#161624" stroke-width="1"/>
+  <!-- Subtle highlight on slabs -->
+  <line x1="2"  y1="2"  x2="30" y2="2"  stroke="#2a2a42" stroke-width="0.5"/>
+  <line x1="34" y1="2"  x2="62" y2="2"  stroke="#2a2a42" stroke-width="0.5"/>
+  <line x1="2"  y1="18" x2="14" y2="18" stroke="#2a2a42" stroke-width="0.5"/>
+  <line x1="18" y1="18" x2="46" y2="18" stroke="#2a2a42" stroke-width="0.5"/>
+</svg>

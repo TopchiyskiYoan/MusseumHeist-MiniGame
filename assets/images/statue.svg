@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Top-down classical statue on square base -->
+  <!-- Stone base (square plinth) -->
+  <rect x="8" y="8" width="48" height="48" fill="#2a2a3e" stroke="#1e1e30" stroke-width="1.5" rx="2"/>
+  <rect x="12" y="12" width="40" height="40" fill="#252538" stroke="#303048" stroke-width="1" rx="1"/>
+  <!-- Statue figure (top-down silhouette of standing figure) -->
+  <!-- Torso -->
+  <ellipse cx="32" cy="30" rx="8" ry="10" fill="#3a3a52" stroke="#2a2a42" stroke-width="1"/>
+  <!-- Head -->
+  <circle cx="32" cy="20" r="6" fill="#3e3e56" stroke="#2e2e46" stroke-width="1"/>
+  <!-- Arms spread -->
+  <ellipse cx="18" cy="30" rx="5" ry="3" fill="#363650" stroke="#262640" stroke-width="0.8" transform="rotate(-20 18 30)"/>
+  <ellipse cx="46" cy="30" rx="5" ry="3" fill="#363650" stroke="#262640" stroke-width="0.8" transform="rotate(20 46 30)"/>
+  <!-- Pedestal ring -->
+  <circle cx="32" cy="30" r="16" fill="none" stroke="#323248" stroke-width="0.6" opacity="0.5"/>
+  <!-- Stone texture highlights -->
+  <line x1="18" y1="16" x2="28" y2="14" stroke="#424260" stroke-width="0.5" opacity="0.6"/>
+  <line x1="36" y1="44" x2="46" y2="46" stroke="#424260" stroke-width="0.5" opacity="0.6"/>
+</svg>

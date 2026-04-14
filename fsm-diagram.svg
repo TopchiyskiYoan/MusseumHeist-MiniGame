@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 480" width="820" height="480" style="background:#0a0a16;font-family:'Courier New',monospace;">
+
+  <!-- Title -->
+  <text x="410" y="36" fill="#3498db" font-size="18" font-weight="bold" text-anchor="middle" letter-spacing="3">FSM STATE DIAGRAM — MUSEUM HEIST NPCs</text>
+
+  <!-- ── States (circles) ── -->
+  <!-- IDLE -->
+  <circle cx="120" cy="180" r="52" fill="#0e0e1e" stroke="#3498db" stroke-width="2"/>
+  <text x="120" y="176" fill="#3498db" font-size="13" font-weight="bold" text-anchor="middle">IDLE</text>
+  <text x="120" y="193" fill="#5d6d7e" font-size="9" text-anchor="middle">vel=0 / wait</text>
+
+  <!-- PATROL -->
+  <circle cx="320" cy="100" r="52" fill="#0e0e1e" stroke="#2ecc71" stroke-width="2"/>
+  <text x="320" y="96" fill="#2ecc71" font-size="13" font-weight="bold" text-anchor="middle">PATROL</text>
+  <text x="320" y="113" fill="#5d6d7e" font-size="9" text-anchor="middle">move to waypoint</text>
+
+  <!-- ALERT  (citizen only) -->
+  <circle cx="560" cy="100" r="52" fill="#0e0e1e" stroke="#e67e22" stroke-width="2"/>
+  <text x="560" y="96" fill="#e67e22" font-size="13" font-weight="bold" text-anchor="middle">ALERT</text>
+  <text x="560" y="113" fill="#5d6d7e" font-size="9" text-anchor="middle">stop + countdown</text>
+
+  <!-- CHASE -->
+  <circle cx="680" cy="260" r="52" fill="#0e0e1e" stroke="#e74c3c" stroke-width="2"/>
+  <text x="680" y="256" fill="#e74c3c" font-size="13" font-weight="bold" text-anchor="middle">CHASE</text>
+  <text x="680" y="273" fill="#5d6d7e" font-size="9" text-anchor="middle">pursue player</text>
+
+  <!-- RETREAT  (police only) -->
+  <circle cx="320" cy="380" r="52" fill="#0e0e1e" stroke="#9b59b6" stroke-width="2"/>
+  <text x="320" y="376" fill="#9b59b6" font-size="13" font-weight="bold" text-anchor="middle">RETREAT</text>
+  <text x="320" y="393" fill="#5d6d7e" font-size="9" text-anchor="middle">return to spawn</text>
+
+  <!-- Initial state arrow -->
+  <line x1="30" y1="180" x2="60" y2="180" stroke="#3498db" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="10" y="175" fill="#3498db" font-size="10">●</text>
+
+  <!-- ── Transitions ── -->
+
+  <!-- IDLE → PATROL  (idleTimer expires) -->
+  <path d="M160,150 Q230,60 268,90" fill="none" stroke="#2ecc71" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="182" y="96" fill="#2ecc71" font-size="9">idleTimer &lt; 0</text>
+
+  <!-- PATROL → IDLE  (waypoint reached) -->
+  <path d="M275,130 Q200,150 163,165" fill="none" stroke="#3498db" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="185" y="162" fill="#3498db" font-size="9">arrived</text>
+
+  <!-- PATROL → ALERT  (citizen: masked player nearby) -->
+  <path d="M372,100 L508,100" fill="none" stroke="#e67e22" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="420" y="90" fill="#e67e22" font-size="9">dist &lt; 3t ∧ masked</text>
+
+  <!-- ALERT → PATROL  (player unmasked / moves away) -->
+  <path d="M520,128 Q440,160 362,128" fill="none" stroke="#2ecc71" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="415" y="158" fill="#2ecc71" font-size="9">!masked ∨ dist&gt;5t</text>
+
+  <!-- ALERT → CHASE  (5s elapsed → dispatch police → police go CHASE) -->
+  <path d="M608,128 L648,232" fill="none" stroke="#e74c3c" stroke-width="1.5" stroke-dasharray="5,3" marker-end="url(#arr)"/>
+  <text x="638" y="185" fill="#e74c3c" font-size="9">timer=0 →</text>
+  <text x="638" y="196" fill="#e74c3c" font-size="9">police spawn</text>
+
+  <!-- PATROL → CHASE  (guard: player in cone) -->
+  <path d="M368,128 Q540,140 630,232" fill="none" stroke="#e74c3c" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="500" y="155" fill="#e74c3c" font-size="9">in cone / dispatched</text>
+
+  <!-- IDLE → CHASE  (guard: player in cone while idle) -->
+  <path d="M165,210 Q380,280 628,265" fill="none" stroke="#e74c3c" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#arr)"/>
+  <text x="340" y="298" fill="#e74c3c" font-size="9">in cone (while idle)</text>
+
+  <!-- CHASE → PATROL  (guard: player escapes) -->
+  <path d="M640,232 Q510,160 370,128" fill="none" stroke="#2ecc71" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="490" y="200" fill="#2ecc71" font-size="9">dist&gt;6t ∧ !cone</text>
+
+  <!-- CHASE → RETREAT  (police: player unmasked + far) -->
+  <path d="M650,298 Q500,370 373,380" fill="none" stroke="#9b59b6" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="492" y="400" fill="#9b59b6" font-size="9">!masked ∧ dist&gt;8t</text>
+
+  <!-- RETREAT → IDLE  (arrived at spawn) -->
+  <path d="M268,380 Q180,360 155,220" fill="none" stroke="#3498db" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="148" y="316" fill="#3498db" font-size="9">at spawn</text>
+
+  <!-- RETREAT → CHASE  (player re-masks) -->
+  <path d="M368,340 Q560,300 635,295" fill="none" stroke="#e74c3c" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#arr)"/>
+  <text x="455" y="330" fill="#e74c3c" font-size="9">masked ∧ dist&lt;6t</text>
+
+  <!-- ── Legend ── -->
+  <rect x="30" y="430" width="760" height="40" fill="#0c0c18" rx="3"/>
+  <text x="50" y="448" fill="#3498db" font-size="10">● IDLE/PATROL/RETREAT: all NPC types</text>
+  <text x="50" y="462" fill="#e67e22" font-size="10">■ ALERT: Citizens only</text>
+  <text x="280" y="448" fill="#e74c3c" font-size="10">■ CHASE: Guards (cone) + Police (dispatched)</text>
+  <text x="280" y="462" fill="#5d6d7e" font-size="10">dashed = event-driven transition</text>
+  <text x="580" y="448" fill="#5d6d7e" font-size="10">t = tile size  ∧ = AND  ∨ = OR</text>
+  <text x="580" y="462" fill="#5d6d7e" font-size="10">cone = guard light cone FOV</text>
+
+  <!-- Arrow marker -->
+  <defs>
+    <marker id="arr" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L8,3 z" fill="#aaa"/>
+    </marker>
+  </defs>
+</svg>

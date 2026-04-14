@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Burglar/domino mask icon for UI button -->
+  <!-- Background pill -->
+  <rect x="4" y="18" width="56" height="28" fill="#1e1e30" stroke="#2a2a44" stroke-width="1" rx="14"/>
+  <!-- Left eye hole (dark oval) -->
+  <ellipse cx="20" cy="32" rx="10" ry="9" fill="#0a0a18" stroke="#3a3a58" stroke-width="1.2"/>
+  <!-- Right eye hole -->
+  <ellipse cx="44" cy="32" rx="10" ry="9" fill="#0a0a18" stroke="#3a3a58" stroke-width="1.2"/>
+  <!-- Bridge between eyes -->
+  <rect x="27" y="29" width="10" height="6" fill="#1e1e30"/>
+  <!-- Mask top strap -->
+  <path d="M14,19 Q32,10 50,19" fill="none" stroke="#2c3e50" stroke-width="2.5"/>
+  <!-- Mask shine / highlight -->
+  <ellipse cx="20" cy="27" rx="5" ry="3" fill="#3a3a58" opacity="0.4" transform="rotate(-15 20 27)"/>
+  <ellipse cx="44" cy="27" rx="5" ry="3" fill="#3a3a58" opacity="0.4" transform="rotate(15 44 27)"/>
+  <!-- Inner eye glint (sinister) -->
+  <circle cx="17" cy="30" r="2" fill="#e74c3c" opacity="0.5"/>
+  <circle cx="41" cy="30" r="2" fill="#e74c3c" opacity="0.5"/>
+</svg>

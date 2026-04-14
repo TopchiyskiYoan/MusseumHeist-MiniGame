@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Top-down police officer — dark blue uniform, facing RIGHT -->
+  <ellipse cx="33" cy="34" rx="18" ry="16" fill="#000010" opacity="0.35"/>
+  <!-- Body (uniform) -->
+  <circle cx="32" cy="32" r="17" fill="#0d2244" stroke="#081530" stroke-width="1.5"/>
+  <!-- Uniform shirt detail -->
+  <ellipse cx="32" cy="33" rx="8" ry="9" fill="#102a52" stroke="#091a38" stroke-width="0.8"/>
+  <!-- Badge -->
+  <polygon points="32,26 33.2,29.5 37,29.5 34.2,31.8 35.2,35.5 32,33 28.8,35.5 29.8,31.8 27,29.5 30.8,29.5"
+           fill="#c0c0e0" stroke="#9090c0" stroke-width="0.4"/>
+  <!-- Tie / shirt line -->
+  <line x1="32" y1="26" x2="32" y2="40" stroke="#0a1830" stroke-width="1.5"/>
+  <!-- Utility belt -->
+  <rect x="24" y="37" width="16" height="4" fill="#1a1a30" stroke="#0e0e22" stroke-width="0.6" rx="0.5"/>
+  <!-- Head (facing right →) with police cap -->
+  <circle cx="43" cy="27" r="9" fill="#1a3a6a" stroke="#0e2448" stroke-width="1.2"/>
+  <!-- Cap brim (flat-top) -->
+  <rect x="34" y="18" width="18" height="5" fill="#0e1a36" stroke="#080e22" stroke-width="0.8" rx="1"/>
+  <!-- Cap top -->
+  <rect x="36" y="14" width="14" height="6" fill="#121e40" stroke="#080e22" stroke-width="0.5" rx="1"/>
+  <!-- Badge on cap -->
+  <rect x="40" y="15" width="6" height="3" fill="#c0c0e0" opacity="0.8" rx="0.5"/>
+  <!-- Face -->
+  <ellipse cx="45" cy="30" rx="5" ry="4" fill="#1a4070" opacity="0.8"/>
+</svg>

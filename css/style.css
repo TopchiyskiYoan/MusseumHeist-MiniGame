@@ -1,0 +1,240 @@
+/* ─── Reset ──────────────────────────────────────────────────────────────────── */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  background: #050508;
+  overflow: hidden;
+  font-family: 'Courier New', Courier, monospace;
+  color: #fff;
+  user-select: none;
+}
+
+/* ─── Canvas ─────────────────────────────────────────────────────────────────── */
+#game-container {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+}
+
+#canvas {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  display: block;
+  cursor: crosshair;
+}
+
+/* ─── HUD ────────────────────────────────────────────────────────────────────── */
+#hud {
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 10px 20px;
+  background: rgba(0, 0, 0, 0.7);
+  border-bottom: 1px solid #1a1a3e;
+  pointer-events: none;
+}
+#hud.hidden { display: none; }
+
+#hearts-container { display: flex; gap: 5px; }
+.heart {
+  font-size: 22px;
+  color: #e74c3c;
+  transition: color 0.2s;
+  line-height: 1;
+}
+.heart.empty { color: #2c2c2c; }
+
+#mask-status {
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  padding: 3px 9px;
+  border-radius: 2px;
+}
+#mask-status.civilian { color: #2ecc71; border: 1px solid #2ecc71; }
+#mask-status.wanted   { color: #e74c3c; border: 1px solid #e74c3c; }
+
+#alarm-timer {
+  color: #e74c3c;
+  font-size: 15px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+#alarm-timer.hidden { display: none; }
+
+#key-hud {
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  color: #f0c040;
+  display: flex;
+  align-items: center;
+}
+#key-hud.all-collected {
+  color: #2ecc71;
+  text-shadow: 0 0 8px #2ecc71;
+}
+
+#diamond-hud {
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  color: #2c3a4a;
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  transition: color 0.3s, text-shadow 0.3s;
+  pointer-events: none;
+}
+#diamond-hud.active {
+  color: #3498db;
+  text-shadow: 0 0 8px #3498db, 0 0 22px #3498db;
+}
+
+/* ─── Chase status bar ───────────────────────────────────────────────────────── */
+#chase-status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-left: auto;
+}
+#chase-status.hidden { display: none; }
+
+#chase-label {
+  font-size: 10px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  color: #e74c3c;
+  white-space: nowrap;
+  min-width: 90px;
+}
+
+#chase-bar-track {
+  width: 110px;
+  height: 6px;
+  background: #1a1a2e;
+  border: 1px solid #333;
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+#chase-bar-fill {
+  height: 100%;
+  width: 100%;
+  background: #e74c3c;
+  border-radius: 3px;
+  transition: width 0.1s linear, background 0.3s;
+}
+
+#mute-btn {
+  background: none;
+  border: 1px solid #444;
+  color: #ccc;
+  padding: 3px 9px;
+  cursor: pointer;
+  font-size: 15px;
+  border-radius: 3px;
+  pointer-events: all;
+  transition: border-color 0.2s;
+}
+#mute-btn:hover { border-color: #aaa; color: #fff; }
+
+/* ─── UI Overlay ─────────────────────────────────────────────────────────────── */
+#ui-overlay {
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ─── Screens ────────────────────────────────────────────────────────────────── */
+.screen {
+  background: rgba(5, 5, 18, 0.97);
+  border: 1px solid #1a1a4e;
+  padding: 42px 64px;
+  text-align: center;
+  max-width: 640px;
+  width: 92%;
+  box-shadow: 0 0 80px rgba(52, 152, 219, 0.12), inset 0 0 40px rgba(52,152,219,0.03);
+}
+
+.screen h1 {
+  font-size: 40px;
+  letter-spacing: 5px;
+  color: #3498db;
+  text-shadow: 0 0 24px #3498db;
+  margin-bottom: 6px;
+  line-height: 1.2;
+}
+.screen .subtitle {
+  font-size: 12px;
+  letter-spacing: 4px;
+  color: #5d6d7e;
+  margin-bottom: 28px;
+}
+.screen p {
+  color: #95a5a6;
+  line-height: 1.9;
+  font-size: 13px;
+  margin-bottom: 14px;
+}
+.screen em { font-style: normal; }
+
+.divider {
+  border: none;
+  border-top: 1px solid #1a1a4e;
+  margin: 22px 0;
+}
+
+/* ─── Buttons ────────────────────────────────────────────────────────────────── */
+.btn {
+  display: inline-block;
+  padding: 13px 38px;
+  background: #2980b9;
+  color: #fff;
+  border: none;
+  font-family: 'Courier New', monospace;
+  font-size: 13px;
+  letter-spacing: 3px;
+  cursor: pointer;
+  text-transform: uppercase;
+  transition: background 0.2s, box-shadow 0.2s;
+  margin: 6px;
+}
+.btn:hover {
+  background: #3498db;
+  box-shadow: 0 0 28px rgba(52, 152, 219, 0.5);
+}
+.btn.red { background: #c0392b; }
+.btn.red:hover { background: #e74c3c; box-shadow: 0 0 28px rgba(231, 76, 60, 0.5); }
+
+/* ─── Controls Grid ──────────────────────────────────────────────────────────── */
+.controls-grid {
+  display: grid;
+  grid-template-columns: 140px 1fr;
+  gap: 6px 18px;
+  text-align: left;
+  margin: 18px auto;
+  max-width: 400px;
+  font-size: 12px;
+}
+.controls-grid .key  { color: #3498db; }
+.controls-grid .desc { color: #7f8c8d; }
+
+/* ─── Hint overlay (non-blocking) ───────────────────────────────────────────── */
+.hint-screen {
+  background: rgba(5, 5, 18, 0.9);
+  border: 1px solid #1a1a4e;
+  padding: 20px 40px;
+  text-align: center;
+  position: absolute;
+  bottom: 60px;
+  left: 50%;
+  transform: translateX(-50%);
+}
